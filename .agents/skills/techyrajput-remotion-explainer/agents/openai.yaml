@@ -1,0 +1,14 @@
+interface:
+  display_name: TechyRajput Remotion Explainer
+  short_description: Produce narrated TechyRajput reels in Remotion
+  default_prompt: Use $techyrajput-remotion-explainer to make a complete short video.
+    Ask me for missing inputs first.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
